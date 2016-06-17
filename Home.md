@@ -1,0 +1,1 @@
+Welcome to the BitsnPCs.github.io wiki! This web page is a part of my project to evaluate instructions. 
